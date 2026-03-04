@@ -23,7 +23,7 @@ class DetailsScreen extends StatelessWidget {
               ),
               child: Image.asset(
                 recipe.imagePath,
-                height: 240,
+                height: 260,
                 width: double.infinity,
                 fit: BoxFit.cover,
               ),
@@ -35,7 +35,7 @@ class DetailsScreen extends StatelessWidget {
               child: Text(
                 recipe.name,
                 style: const TextStyle(
-                  fontSize: 22,
+                  fontSize: 24,
                   fontWeight: FontWeight.bold,
                 ),
               ),
