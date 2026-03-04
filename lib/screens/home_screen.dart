@@ -3,6 +3,7 @@ import '../data/recipes_data.dart';
 import '../models/recipe.dart';
 import 'details_screen.dart';
 
+// Displays the list of recipes on the home screen
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 

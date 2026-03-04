@@ -1,5 +1,5 @@
 import '../models/recipe.dart';
-
+//Added list of recipes
 final List<Recipe> sampleRecipes = [
   Recipe(
     name: 'Creamy Garlic Pasta',
